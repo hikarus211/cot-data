@@ -1,78 +1,78 @@
 {
-  "report_date": "2026-11-17",
-  "generated_at": "2026-11-28T03:04:57.286146Z",
+  "report_date": "2026-12-01",
+  "generated_at": "2026-12-05T02:45:40.999555Z",
   "tff": {
     "BTC": {
-      "oi": 19257,
-      "lev_net": -1211,
-      "lev_chg": 32,
-      "am_net": 2285,
-      "am_chg": 329
+      "oi": 16424,
+      "lev_net": -868,
+      "lev_chg": 73,
+      "am_net": 963,
+      "am_chg": -242
     },
     "ETH": {
-      "oi": 27443,
-      "lev_net": -1733,
-      "lev_chg": 732,
-      "am_net": -1893,
-      "am_chg": 147
+      "oi": 21721,
+      "lev_net": -1252,
+      "lev_chg": 124,
+      "am_net": -1905,
+      "am_chg": -29
     },
     "EUR": {
-      "oi": 866032,
-      "lev_net": -76587,
-      "lev_chg": -4911,
-      "am_net": 147234,
-      "am_chg": -18243
+      "oi": 914133,
+      "lev_net": -62701,
+      "lev_chg": -6478,
+      "am_net": 188237,
+      "am_chg": 37675
     },
     "JPY": {
-      "oi": 390361,
-      "lev_net": -23790,
-      "lev_chg": -6935,
-      "am_net": 84681,
-      "am_chg": -5663
+      "oi": 458509,
+      "lev_net": -25512,
+      "lev_chg": -17830,
+      "am_net": 53047,
+      "am_chg": -37499
     },
     "GBP": {
-      "oi": 233499,
-      "lev_net": 28790,
-      "lev_chg": -5705,
-      "am_net": -104615,
-      "am_chg": 1345
+      "oi": 281929,
+      "lev_net": 20693,
+      "lev_chg": -6215,
+      "am_net": -94585,
+      "am_chg": 4521
     },
     "AUD": {
-      "oi": 374281,
-      "lev_net": 37980,
-      "lev_chg": -12839,
-      "am_net": -182725,
-      "am_chg": -25518
+      "oi": 492351,
+      "lev_net": 9621,
+      "lev_chg": -26359,
+      "am_net": -137560,
+      "am_chg": 39721
     },
     "CAD": {
-      "oi": 358186,
-      "lev_net": -72118,
-      "lev_chg": -3913,
-      "am_net": 5365,
-      "am_chg": -9115
+      "oi": 353774,
+      "lev_net": -64356,
+      "lev_chg": 7441,
+      "am_net": -28119,
+      "am_chg": -37110
     },
     "CHF": {
-      "oi": 126410,
-      "lev_net": -19763,
-      "lev_chg": -3693,
-      "am_net": -11204,
-      "am_chg": 1965
+      "oi": 138982,
+      "lev_net": -12055,
+      "lev_chg": 4747,
+      "am_net": -14627,
+      "am_chg": -5073
     }
   },
   "disagg": {
     "GOLD": {
-      "oi": 407834,
-      "mm_net": -25996,
-      "mm_chg": -43009,
-      "prod_net": -4591,
-      "prod_chg": 3294
+      "oi": 349733,
+      "mm_net": -5036,
+      "mm_chg": -50612,
+      "prod_net": -545,
+      "prod_chg": -11925
     },
     "SILVER": {
-      "oi": 122945,
-      "mm_net": -1381,
-      "mm_chg": -3386,
-      "prod_net": -12877,
-      "prod_chg": -4739
+      "oi": 107794,
+      "mm_net": 5074,
+      "mm_chg": -6130,
+      "prod_net": -11214,
+      "prod_chg": -9434
     }
   }
 }
